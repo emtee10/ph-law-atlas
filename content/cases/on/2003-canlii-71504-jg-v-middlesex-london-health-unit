@@ -1,0 +1,56 @@
+---
+id: 2003-canlii-71504
+title: JG v. Middlesex-London Health Unit
+citation: 2003 CanLII 71504
+decision_date: 2003-09-15
+jurisdiction: ON
+court: ONHSARB
+
+canlii:
+  database_id: onhsarb
+  case_id: 2003canlii71504
+  url: https://www.canlii.org/en/on/onhsarb/doc/2003/2003canlii71504/2003canlii71504.html
+  language: en
+  docket_number: null
+
+relevance: direct_public_health
+
+public_health_functions:
+  - health-hazards
+topics:
+  - reasonable-and-probable-grounds
+  - evidence
+
+diseases_or_hazards:
+  - bats
+  - rabies
+settings:
+  - residential
+
+legislation:
+  - jurisdiction: ON
+    statute: Health Protection and Promotion Act
+    short_name: HPPA
+    citation: "RSO 1990, c H.7"
+    provisions:
+      - s13
+
+case_family: []
+
+relationships: []
+
+public_health_organizations:
+  - id: middlesex-london
+    name: Middlesex-London Health Unit
+    role: respondent
+
+public_health_roles:
+  - public-health-inspector
+
+editorial:
+  status: stub
+  legal_reviewed: false
+  created_date: 2026-12-22
+  last_updated: 2026-12-22
+  last_verified_against_source: 2026-12-22
+---
