@@ -48,10 +48,10 @@ public_health_roles:
   - public-health-inspector
 
 editorial:
-  status: draft
+  status: reviewed
   legal_reviewed: false
   created_date: 2026-12-22
-  last_updated: 2026-12-22
+  last_updated: 2026-12-23
   last_verified_against_source: 2026-12-22
 ---
 
@@ -75,7 +75,7 @@ The appellant disputed that there was an infestation of bats. He was able to pro
 
 > In my opinion after completed looking over the home and inside the attic there is not an infestation of bats.
 
-The respondent's evidence suggsted that the order had been based on anecdotal reports of bat sightings by tenants.
+The respondent's evidence suggested that the order had been based on anecdotal reports of bat sightings by tenants.
 
 He also argued that compliance was not reasonably possible because the order required that he engage a pest control company licensed by the Ministry of the Environment. He testified to being informed by Ministry staff that the Ministry does not license companies to eradicate bats.
 
