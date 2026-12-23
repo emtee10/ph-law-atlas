@@ -1,0 +1,106 @@
+---
+id: 2003-canlii-71504
+title: JG v. Middlesex-London Health Unit
+citation: 2003 CanLII 71504
+decision_date: 2003-09-15
+jurisdiction: ON
+court: ONHSARB
+
+canlii:
+  database_id: onhsarb
+  case_id: 2003canlii71504
+  url: https://www.canlii.org/en/on/onhsarb/doc/2003/2003canlii71504/2003canlii71504.html
+  language: en
+  docket_number: null
+
+relevance: direct_public_health
+
+public_health_functions:
+  - health-hazards
+topics:
+  - reasonable-and-probable-grounds
+  - evidence
+
+diseases_or_hazards:
+  - bats
+  - rabies
+settings:
+  - residential
+
+legislation:
+  - jurisdiction: ON
+    statute: Health Protection and Promotion Act
+    short_name: HPPA
+    citation: "RSO 1990, c H.7"
+    provisions:
+      - s13
+
+case_family: []
+
+relationships: []
+
+public_health_organizations:
+  - id: middlesex-london
+    name: Middlesex-London Health Unit
+    role: respondent
+
+public_health_roles:
+  - public-health-inspector
+
+editorial:
+  status: reviewed
+  legal_reviewed: false
+  created_date: 2026-12-22
+  last_updated: 2026-12-23
+  last_verified_against_source: 2026-12-22
+---
+
+# JG v. Middlesex-London Health Unit
+
+## 30-second read
+
+HSARB considered an appeal from a s.13 HPPA order concerning an alleged bat infestation. The appellant disputed that an infestation existed and also argued that the order could not reasonably be complied with because a qualified removal company could not be found. HSARB concluded that the evidence did not establish the alleged bat infestation. Because it could not conclude that the factual condition said to constitute the health hazard existed, the Board held that the statutory basis for the s.13 order had not been established and that the order could not stand.
+
+## Why this matters to an MOH/AMOH
+
+The case illustrates that the potential seriousness of a suspected hazard does not remove the need for an adequate factual basis for concluding that the hazard actually exists. Before issuing a s.13 order, an MOH or public health inspector must have reasonable and probable grounds both for the existence of a health hazard and for the necessity of the requirements imposed to decrease or eliminate it.
+
+The decision is particularly useful as a reminder to distinguish evidence that a condition is capable of causing harm from evidence that the condition relied upon as the basis for an order is actually present in the circumstances under investigation.
+
+## Factual background
+
+A s.13 order was issued in relation to an alleged bat infestation. The appellant challenged the order before HSARB.
+
+The appellant disputed that there was an infestation of bats. He was able to produce a report from a wildlife control company from the date of the order, stating:
+
+> In my opinion after completed looking over the home and inside the attic there is not an infestation of bats.
+
+The respondent's evidence suggested that the order had been based on anecdotal reports of bat sightings by tenants.
+
+He also argued that compliance was not reasonably possible because the order required that he engage a pest control company licensed by the Ministry of the Environment. He testified to being informed by Ministry staff that the Ministry does not license companies to eradicate bats.
+
+## Issues
+
+The Board considered whether the statutory requirements for a s.13 order had been met, including:
+
+1. whether there were reasonable and probable grounds to conclude that a health hazard existed because of a bat infestation; and
+
+2. whether the requirements imposed by the order were necessary to decrease the effect of or eliminate that health hazard.
+
+The appellant also raised the practical ability to obtain qualified bat-removal services.
+
+## Decision
+
+HSARB concluded that the evidence before it did not establish an infestation of bats.
+
+The Board stated that an MOH or public health inspector may make a s.13 order only where they are of the opinion, on reasonable and probable grounds, that a health hazard exists and that the requirements specified in the order are necessary to decrease or eliminate that hazard.
+
+Because the Board was not satisfied that the alleged bat infestation existed, it could not conclude that a health hazard had been established. It therefore held that the order could not stand.
+
+## Reasoning
+
+Section 13 requires more than identifying a condition that could potentially create a health risk. The statutory authority to issue an order depends on reasonable and probable grounds for the opinion that a health hazard actually exists.
+
+In this case, HSARB was not satisfied on the evidence that there was a bat infestation. Without that factual predicate, the Board could not conclude that the health hazard relied upon by the health unit existed.
+
+The decision therefore turned on the first branch of the s.13 test. Once the Board concluded that the evidence did not establish the alleged infestation and resulting health hazard, the order could not be sustained.
